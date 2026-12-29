@@ -1,5 +1,20 @@
 # SIDE-trivium
 
+**Seven and seven.** The specification of ξ is read as seven instructions. The primes 2 and 3, with the sign −1, generate seven quadratic fields, the fields of conductor dividing 24. This kernel compiles that the two sevens are in bijection as types.
+
+## What this kernel proves, and how to check it
+
+Each statement is a theorem at tag `v0.1.2`. Build at the tag, open the file at the line, and run `#print axioms` on the name.
+
+| Statement | Declaration | File and line | Standing |
+|---|---|---|---|
+| The type of the seven instructions and the type of the seven quadratic fields each have seven members and are in bijection. | `Trivium.trivium_theorem` | `Trivium/Bijection.lean` :264 | derived, as a statement about two enumerated types; which instruction sits with which field is a choice of labelling |
+
+**The paper.** *The Pair {2, 3} and the Seven Quadratic Fields of Conductor Dividing 24* develops it. *The Instructions in the Specification of ξ(s)*, *The Third Identity Element of Arithmetic* and *A Place to Stand* cite it. Deposited at Zenodo; the monograph's record for all versions is 10.5281/zenodo.19675355.
+
+## Build and history
+
+
 SIDE-trivium compiles an equivalence between two seven-constructor enumerations. Statements at ec92d62:
 
     theorem trivium_theorem : Nonempty (MechanismClass ≃ QuadraticDiscriminant) ∧ Fintype.card MechanismClass = 7 ∧ Fintype.card QuadraticDiscriminant = 7 (Trivium/Bijection.lean :256)
